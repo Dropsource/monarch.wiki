@@ -25,7 +25,13 @@ local_flutter_sdks:
   - /Users/bob/development/flutter-sdks/stable
 ```
 
-4. Build all the monarch modules:
+4. Run `dart pub get` inside the tools directory:
+```sh
+$ cd tools
+$ dart pub get
+```
+
+5. From the monarch root directory, build all the monarch modules:
 ```sh
 $ dart tools/build.dart
 ```
@@ -41,12 +47,12 @@ $ dart tools/build_internal.dart
 
 The build scripts will output the built artifacts to the out directory.
 
-5. Run the tests:
+6. Run the tests:
 ```sh
 $ dart tools/run_tests.dart
 ```
 
-6. Run the version of Monarch you just built against a new Flutter project:
+7. Run the version of Monarch you just built against a new Flutter project:
 ```sh
 $ flutter create my_project
 $ cd my_project
