@@ -22,7 +22,7 @@ The Monarch CLI runs in a dart process. Its source code is inside the `cli` dire
 The Monarch CLI orchestrates many processes and tasks required to run Monarch.
 
 ### Platform Window Manager
-The Platform Window Manager, or simply Window Manager, is a windowless native process. Its source code is re-written on each platform:
+The Platform Window Manager, or simply Window Manager, is a native process. Its source code is re-written on each platform:
 
 - On macOS it is written using Swift/Cocoa. 
 - On Windows it is written using C++/Win32. 
