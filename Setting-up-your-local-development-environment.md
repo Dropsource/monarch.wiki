@@ -32,10 +32,8 @@ local_flutter_sdks:
   - /Users/bob/development/flutter-sdks/beta
   - /Users/bob/development/flutter-sdks/stable
 ```
-On Linux, as of 2023-01-31, you can only use the Flutter master channel for
-Monarch. We are waiting for this 
-[Flutter Engine PR](https://github.com/flutter/engine/pull/38296) to make it 
-to the beta or stable channel. 
+Monarch Linux works on Flutter 3.9 or above. As of 2023-03-17, Flutter 3.9 is on the 
+beta channel. You can also use the Flutter master channel.
 
 1. Run `dart pub get` inside the tools directory:
 ```sh
