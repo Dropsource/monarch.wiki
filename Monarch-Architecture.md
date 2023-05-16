@@ -102,8 +102,6 @@ The Preview API may have multiple clients. Currently, the Controller and the CLI
 
 The clients and the Preview API discover each other via the Discovery API which is implemented by the CLI. When each API service starts, it registers itself with the Discovery API, which allows its clients to discover each other.
 
-
-
-
-
+Lastly, the Monarch integration tests also use the Preview API to exercise Monarch and 
+to verify state.
 
